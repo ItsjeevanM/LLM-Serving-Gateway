@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.pytest_cache/
+*.gguf
+models/
+llama.cpp/
+llama-cuda/
+Models/
+body*.json
+results/practice/

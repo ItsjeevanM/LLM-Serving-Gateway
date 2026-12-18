@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-12-18T06:46:49.615332+00:00",
+  "exp": "E1",
+  "label": "parallel4",
+  "git_commit": "unknown",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "nvidia_smi": "NVIDIA GeForce RTX 4050 Laptop GPU, 610.91, 6141 MiB",
+  "server_flags": "-c 8192 -np 4 -ngl 99",
+  "model": "qwen2.5-1.5b-instruct-q4_k_m",
+  "max_tokens": 128,
+  "temperature": 0.0,
+  "stream": true,
+  "prompts_file": "bench/prompts.jsonl",
+  "prompt_limit": null,
+  "prompt_repeats": 1
+}

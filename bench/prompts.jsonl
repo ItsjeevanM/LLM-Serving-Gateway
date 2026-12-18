@@ -1,0 +1,50 @@
+{"id": "p00", "bucket": "short", "prompt": "Give a two-sentence explanation of the CAP theorem."}
+{"id": "p01", "bucket": "short", "prompt": "List three key facts about OAuth 2.0."}
+{"id": "p02", "bucket": "medium", "prompt": "Compare the CAP theorem with a simpler alternative and state when each is a better choice."}
+{"id": "p03", "bucket": "medium", "prompt": "Explain garbage collection to a second-year computer science student in a short paragraph."}
+{"id": "p04", "bucket": "short", "prompt": "In one sentence, what is TCP congestion control?"}
+{"id": "p05", "bucket": "medium", "prompt": "Compare DNS resolution with a simpler alternative and state when each is a better choice."}
+{"id": "p06", "bucket": "medium", "prompt": "Compare binary search trees with a simpler alternative and state when each is a better choice."}
+{"id": "p07", "bucket": "medium", "prompt": "Describe one common mistake people make with TLS handshakes and how to avoid it."}
+{"id": "p08", "bucket": "short", "prompt": "In one sentence, what is B-trees?"}
+{"id": "p09", "bucket": "medium", "prompt": "Describe one common mistake people make with hash tables and how to avoid it."}
+{"id": "p10", "bucket": "short", "prompt": "Give a two-sentence explanation of Docker containers."}
+{"id": "p11", "bucket": "short", "prompt": "In one sentence, what is the CAP theorem?"}
+{"id": "p12", "bucket": "long", "prompt": "You are mentoring a junior backend engineer. Walk through virtual memory step by step, including trade-offs, performance considerations, and three interview-style questions with answers."}
+{"id": "p13", "bucket": "medium", "prompt": "Compare database indexing with a simpler alternative and state when each is a better choice."}
+{"id": "p14", "bucket": "long", "prompt": "You are mentoring a junior backend engineer. Walk through the CAP theorem step by step, including trade-offs, performance considerations, and three interview-style questions with answers."}
+{"id": "p15", "bucket": "medium", "prompt": "Compare garbage collection with a simpler alternative and state when each is a better choice."}
+{"id": "p16", "bucket": "long", "prompt": "You are mentoring a junior backend engineer. Walk through map-reduce step by step, including trade-offs, performance considerations, and three interview-style questions with answers."}
+{"id": "p17", "bucket": "short", "prompt": "In one sentence, what is B-trees?"}
+{"id": "p18", "bucket": "medium", "prompt": "Describe one common mistake people make with database indexing and how to avoid it."}
+{"id": "p19", "bucket": "long", "prompt": "Write a detailed explanation of garbage collection. Cover the core idea, a concrete example, typical failure modes, and how you would test or monitor a system that depends on it."}
+{"id": "p20", "bucket": "short", "prompt": "List three key facts about event loops."}
+{"id": "p21", "bucket": "short", "prompt": "Give a two-sentence explanation of virtual memory."}
+{"id": "p22", "bucket": "medium", "prompt": "Compare binary search trees with a simpler alternative and state when each is a better choice."}
+{"id": "p23", "bucket": "medium", "prompt": "Explain garbage collection to a second-year computer science student in a short paragraph."}
+{"id": "p24", "bucket": "medium", "prompt": "Explain TLS handshakes to a second-year computer science student in a short paragraph."}
+{"id": "p25", "bucket": "short", "prompt": "List three key facts about consistent hashing."}
+{"id": "p26", "bucket": "short", "prompt": "Give a two-sentence explanation of TLS handshakes."}
+{"id": "p27", "bucket": "short", "prompt": "In one sentence, what is database indexing?"}
+{"id": "p28", "bucket": "medium", "prompt": "Explain CPU caches to a second-year computer science student in a short paragraph."}
+{"id": "p29", "bucket": "long", "prompt": "You are mentoring a junior backend engineer. Walk through binary search trees step by step, including trade-offs, performance considerations, and three interview-style questions with answers."}
+{"id": "p30", "bucket": "medium", "prompt": "Describe one common mistake people make with binary search trees and how to avoid it."}
+{"id": "p31", "bucket": "short", "prompt": "In one sentence, what is consistent hashing?"}
+{"id": "p32", "bucket": "medium", "prompt": "Compare OAuth 2.0 with a simpler alternative and state when each is a better choice."}
+{"id": "p33", "bucket": "medium", "prompt": "Describe one common mistake people make with Docker containers and how to avoid it."}
+{"id": "p34", "bucket": "short", "prompt": "In one sentence, what is B-trees?"}
+{"id": "p35", "bucket": "medium", "prompt": "Explain REST versus gRPC to a second-year computer science student in a short paragraph."}
+{"id": "p36", "bucket": "long", "prompt": "Write a detailed explanation of database indexing. Cover the core idea, a concrete example, typical failure modes, and how you would test or monitor a system that depends on it."}
+{"id": "p37", "bucket": "medium", "prompt": "Describe one common mistake people make with hash tables and how to avoid it."}
+{"id": "p38", "bucket": "short", "prompt": "Give a two-sentence explanation of map-reduce."}
+{"id": "p39", "bucket": "long", "prompt": "You are mentoring a junior backend engineer. Walk through map-reduce step by step, including trade-offs, performance considerations, and three interview-style questions with answers."}
+{"id": "p40", "bucket": "long", "prompt": "Write a detailed explanation of TLS handshakes. Cover the core idea, a concrete example, typical failure modes, and how you would test or monitor a system that depends on it."}
+{"id": "p41", "bucket": "medium", "prompt": "Compare the CAP theorem with a simpler alternative and state when each is a better choice."}
+{"id": "p42", "bucket": "medium", "prompt": "Describe one common mistake people make with Docker containers and how to avoid it."}
+{"id": "p43", "bucket": "short", "prompt": "In one sentence, what is the CAP theorem?"}
+{"id": "p44", "bucket": "short", "prompt": "List three key facts about consistent hashing."}
+{"id": "p45", "bucket": "long", "prompt": "Write a detailed explanation of Docker containers. Cover the core idea, a concrete example, typical failure modes, and how you would test or monitor a system that depends on it."}
+{"id": "p46", "bucket": "long", "prompt": "You are mentoring a junior backend engineer. Walk through DNS resolution step by step, including trade-offs, performance considerations, and three interview-style questions with answers."}
+{"id": "p47", "bucket": "medium", "prompt": "Explain DNS resolution to a second-year computer science student in a short paragraph."}
+{"id": "p48", "bucket": "medium", "prompt": "Compare virtual memory with a simpler alternative and state when each is a better choice."}
+{"id": "p49", "bucket": "long", "prompt": "You are mentoring a junior backend engineer. Walk through DNS resolution step by step, including trade-offs, performance considerations, and three interview-style questions with answers."}

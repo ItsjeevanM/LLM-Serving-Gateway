@@ -1,0 +1,72 @@
+# HELP servelm_requests_total Requests by final status
+# TYPE servelm_requests_total counter
+servelm_requests_total{status="200"} 155.0
+# HELP servelm_requests_created Requests by final status
+# TYPE servelm_requests_created gauge
+servelm_requests_created{status="200"} 1.797578178585574e+09
+# HELP servelm_queue_depth Requests waiting for a slot
+# TYPE servelm_queue_depth gauge
+servelm_queue_depth 0.0
+# HELP servelm_inflight Requests currently running upstream
+# TYPE servelm_inflight gauge
+servelm_inflight 0.0
+# HELP servelm_ttft_seconds Time to first token
+# TYPE servelm_ttft_seconds histogram
+servelm_ttft_seconds_bucket{le="0.01"} 0.0
+servelm_ttft_seconds_bucket{le="0.025"} 0.0
+servelm_ttft_seconds_bucket{le="0.05"} 0.0
+servelm_ttft_seconds_bucket{le="0.1"} 0.0
+servelm_ttft_seconds_bucket{le="0.25"} 0.0
+servelm_ttft_seconds_bucket{le="0.5"} 0.0
+servelm_ttft_seconds_bucket{le="1.0"} 0.0
+servelm_ttft_seconds_bucket{le="2.0"} 0.0
+servelm_ttft_seconds_bucket{le="5.0"} 0.0
+servelm_ttft_seconds_bucket{le="10.0"} 0.0
+servelm_ttft_seconds_bucket{le="30.0"} 0.0
+servelm_ttft_seconds_bucket{le="60.0"} 0.0
+servelm_ttft_seconds_bucket{le="120.0"} 0.0
+servelm_ttft_seconds_bucket{le="+Inf"} 0.0
+servelm_ttft_seconds_count 0.0
+servelm_ttft_seconds_sum 0.0
+# HELP servelm_ttft_seconds_created Time to first token
+# TYPE servelm_ttft_seconds_created gauge
+servelm_ttft_seconds_created 1.7975781684049723e+09
+# HELP servelm_request_latency_seconds End-to-end request latency
+# TYPE servelm_request_latency_seconds histogram
+servelm_request_latency_seconds_bucket{le="0.01"} 144.0
+servelm_request_latency_seconds_bucket{le="0.025"} 144.0
+servelm_request_latency_seconds_bucket{le="0.05"} 144.0
+servelm_request_latency_seconds_bucket{le="0.1"} 144.0
+servelm_request_latency_seconds_bucket{le="0.25"} 144.0
+servelm_request_latency_seconds_bucket{le="0.5"} 146.0
+servelm_request_latency_seconds_bucket{le="1.0"} 150.0
+servelm_request_latency_seconds_bucket{le="2.0"} 153.0
+servelm_request_latency_seconds_bucket{le="5.0"} 155.0
+servelm_request_latency_seconds_bucket{le="10.0"} 155.0
+servelm_request_latency_seconds_bucket{le="30.0"} 155.0
+servelm_request_latency_seconds_bucket{le="60.0"} 155.0
+servelm_request_latency_seconds_bucket{le="120.0"} 155.0
+servelm_request_latency_seconds_bucket{le="+Inf"} 155.0
+servelm_request_latency_seconds_count 155.0
+servelm_request_latency_seconds_sum 12.479708099854179
+# HELP servelm_request_latency_seconds_created End-to-end request latency
+# TYPE servelm_request_latency_seconds_created gauge
+servelm_request_latency_seconds_created 1.7975781684049723e+09
+# HELP servelm_tokens_generated_total Completion tokens generated
+# TYPE servelm_tokens_generated_total counter
+servelm_tokens_generated_total 1093.0
+# HELP servelm_tokens_generated_created Completion tokens generated
+# TYPE servelm_tokens_generated_created gauge
+servelm_tokens_generated_created 1.7975781684049723e+09
+# HELP servelm_cache_hits_total Response cache hits
+# TYPE servelm_cache_hits_total counter
+servelm_cache_hits_total 144.0
+# HELP servelm_cache_hits_created Response cache hits
+# TYPE servelm_cache_hits_created gauge
+servelm_cache_hits_created 1.7975781684049723e+09
+# HELP servelm_cache_misses_total Response cache misses
+# TYPE servelm_cache_misses_total counter
+servelm_cache_misses_total 11.0
+# HELP servelm_cache_misses_created Response cache misses
+# TYPE servelm_cache_misses_created gauge
+servelm_cache_misses_created 1.7975781684049723e+09

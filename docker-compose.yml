@@ -1,0 +1,25 @@
+# Runs the gateway and Prometheus. llama-server runs on the HOST (needs your GPU); start it first.
+services:
+  gateway:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      SERVELM_UPSTREAM_URL: ${SERVELM_UPSTREAM_URL:-http://host.docker.internal:8080}
+      SERVELM_API_KEYS: ${SERVELM_API_KEYS:?set SERVELM_API_KEYS}
+      SERVELM_MAX_INFLIGHT: ${SERVELM_MAX_INFLIGHT:-4}
+      SERVELM_MAX_QUEUE: ${SERVELM_MAX_QUEUE:-32}
+      SERVELM_RATE_LIMIT_RPS: ${SERVELM_RATE_LIMIT_RPS:-20}
+      SERVELM_RATE_LIMIT_BURST: ${SERVELM_RATE_LIMIT_BURST:-40}
+      SERVELM_CACHE_ENABLED: ${SERVELM_CACHE_ENABLED:-true}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  prometheus:
+    image: prom/prometheus:latest
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    depends_on:
+      - gateway
