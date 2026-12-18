@@ -1,4 +1,4 @@
-# servelm: LLM Serving Gateway
+# Serv-LLM: LLM Serving Gateway
 
 A FastAPI gateway in front of llama.cpp's `llama-server` that adds request queueing, per-key rate limiting, response caching, token streaming and Prometheus metrics, benchmarked under concurrent load on a 6 GB laptop GPU.
 
